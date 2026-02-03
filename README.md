@@ -123,4 +123,10 @@ Free to use and modify for your testing needs.
 
 ## Support
 
-For issues or questions, please check the Postman community forums or create an issue in the repository.
+Please leverage this project at your own risk. This is an open source community project with minimal support. All code has been generated from Claude code.
+
+# Screenshots
+
+<img width="895" height="825" alt="Screenshot 2026-02-03 at 5 19 13 pm" src="https://github.com/user-attachments/assets/a6376a4e-12ed-416c-8d3a-5fa4de9e4f75" />
+<img width="901" height="587" alt="Screenshot 2026-02-03 at 5 19 16 pm" src="https://github.com/user-attachments/assets/f42b6b5b-1e9d-4817-96c0-e4b1d4a7bb83" />
+
