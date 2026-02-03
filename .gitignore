@@ -1,0 +1,20 @@
+# Sample HTML reports (users will have their own)
+*.html
+!index.html
+
+# Screenshots and images
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postman Performance Report Comparison</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@2.9.4/dist/Chart.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Performance Report Comparison Tool</h1>
+            <p class="subtitle">Upload multiple Postman performance test reports to compare results</p>
+        </header>
+
+        <!-- File Upload Section -->
+        <section class="upload-section" id="uploadSection">
+            <div class="upload-area">
+                <div class="upload-icon">📁</div>
+                <h2>Upload Performance Reports</h2>
+                <p>Select multiple .html report files to compare</p>
+                <input type="file" id="fileInput" accept=".html" multiple>
+                <button class="btn-primary" onclick="document.getElementById('fileInput').click()">
+                    Choose Files
+                </button>
+                <div class="file-list" id="fileList"></div>
+            </div>
+        </section>
+
+        <!-- Comparison Section (Hidden initially) -->
+        <section class="comparison-section" id="comparisonSection" style="display: none;">
+            <!-- Summary Metrics -->
+            <div class="summary-section">
+                <h2>Summary Comparison</h2>
+                <p style="color: #999; font-size: 0.9rem; margin-bottom: 20px;">
+                    First report is the baseline. Other reports show delta compared to baseline
+                    <span style="color: #4caf50;">(↓ green = better)</span>
+                    <span style="color: #f44336;">(↑ red = worse)</span>
+                </p>
+                <div id="summaryMetrics"></div>
+            </div>
+
+            <!-- Charts Section -->
+            <div class="charts-section">
+                <h2>Performance Over Time</h2>
+                <div class="chart-container">
+                    <canvas id="performanceChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Detailed Comparison Table -->
+            <div class="table-section">
+                <h2>Detailed Request Metrics</h2>
+                <div class="table-controls">
+                    <input type="text" id="searchInput" placeholder="Filter by request name..." onkeyup="filterTable()">
+                </div>
+                <div class="table-wrapper">
+                    <div id="comparisonTable"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
